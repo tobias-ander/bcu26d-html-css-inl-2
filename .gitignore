@@ -42,3 +42,6 @@ lerna-debug.log*
 
 # TypeScript
 *.tsbuildinfo
+
+# Compiled CSS (Sass output, built by GitHub Actions on deploy)
+/css/
