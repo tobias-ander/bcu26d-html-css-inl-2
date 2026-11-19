@@ -1,1 +1,78 @@
-<!-- här skriver du din kod -->
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>SCANLINE 2027 – konferens om retrodatorer och demoscene</title>
+    <meta
+      name="description"
+      content="SCANLINE 2027 samlar demoscenare, hårdvarunördar och chiptune-artister i Göteborg 12–13 mars. Program, talare, biljetter och vägbeskrivning."
+    />
+    <link
+      rel="canonical"
+      href="https://medieinstitutet.github.io/bcu26d-inl-2-konferens-tobias-ander/"
+    />
+
+    <!-- Krävs för att allt ska följa aktivt tema -->
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f2efe6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0d17" media="(prefers-color-scheme: dark)" />
+
+    <!-- Hämtar fontfilerna som cors-request för crossorigin -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet" />
+
+    <!-- Kompileras från scss / av sass. Gitignorerad och byggs av GitHub Actions -->
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+
+  <body>
+    <!-- Första val i tab-ordning för att tangentbordsanvändare ska kunna hoppa till innehållet direkt -->
+    <a class="skip-link" href="#huvudinnehall">Hoppa till innehållet</a>
+
+    <header class="site-header">
+      <!-- Använder p här istället för att detta inte är den direkta sidrubriken, kommer senare some h1 -->
+      <p class="site-header__wordmark">SCANLINE 2027</p>
+
+      <nav class="site-nav" aria-label="Huvudmeny">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#program">Program</a></li>
+          <li><a class="site-nav__link" href="#talare">Talare</a></li>
+          <li><a class="site-nav__link" href="#biljetter">Biljetter</a></li>
+          <li><a class="site-nav__link" href="#plats">Plats</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="huvudinnehall">
+      <!-- aria-labelledby ger varje section ett namn, vilket är det som gör den
+           till ett region-landmärke. Utan namn blir den generic och syns inte i
+           skärmläsarens landmärkeslista -->
+      <section class="hero" aria-labelledby="hero-rubrik">
+        <h1 id="hero-rubrik">SCANLINE 2027</h1>
+      </section>
+
+      <section class="section" id="program" aria-labelledby="program-rubrik">
+        <h2 id="program-rubrik">Program</h2>
+      </section>
+
+      <section class="section" id="talare" aria-labelledby="talare-rubrik">
+        <h2 id="talare-rubrik">Talare</h2>
+      </section>
+
+      <section class="section" id="biljetter" aria-labelledby="biljetter-rubrik">
+        <h2 id="biljetter-rubrik">Biljetter</h2>
+      </section>
+
+      <section class="section" id="plats" aria-labelledby="plats-rubrik">
+        <h2 id="plats-rubrik">Plats och praktisk information</h2>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>SCANLINE 2027 – en fiktiv konferens byggd som skoluppgift.</p>
+    </footer>
+  </body>
+</html>
