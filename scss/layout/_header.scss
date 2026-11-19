@@ -1,0 +1,45 @@
+@use "../abstracts/breakpoints" as bp;
+
+/* Wordmark och meny följer med av flex direction column. sidnamn till vänster och menyn till höger. */
+.site-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+  padding-block: var(--space-m);
+
+  @include bp.from-tablet {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* Versal Verdana med luft mellan bokstäver. */
+.site-header__wordmark {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* list-style-type: "" döljer punkterna men behåller listsemantiken. Funkar bättre för Safari webbläsare. */
+.site-nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-m);
+  list-style-type: "";
+}
+
+.site-nav__link {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--color-accent);
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.site-nav__link:hover {
+  color: var(--color-accent-hover);
+  text-decoration: underline;
+}

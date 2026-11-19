@@ -1,0 +1,18 @@
+/* Brytpunkter i em, inte px. värdena i em räknas mot användarens webbläsares
+ * grundstorlek.
+ */
+
+$tablet: 36em;
+$desktop: 64em;
+
+@mixin from-tablet {
+  @media (min-width: $tablet) {
+    @content;
+  }
+}
+
+@mixin from-desktop {
+  @media (min-width: $desktop) {
+    @content;
+  }
+}
