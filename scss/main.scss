@@ -1,4 +1,5 @@
-/* Sass kompilerar denna filen och de andra filerna som startar med _
+/*
+ * Sass kompilerar denna filen och de andra filerna som startar med _
  * dras in här utifrån ordningen.
  */
 
@@ -20,3 +21,4 @@
 @use "components/speakers";
 @use "components/tickets";
 @use "components/venue";
+@use "components/theme-toggle";

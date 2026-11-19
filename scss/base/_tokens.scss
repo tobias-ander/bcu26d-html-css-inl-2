@@ -1,8 +1,14 @@
-/* Designtokens för hela sidan. Ljust tema är bas, mörkt skrivs över i media-frågan.
- * Kontrasterna är uträknade mot elementets faktiska bakgrund, se README. */
+/*
+ * Designtokens för hela sidan. Ljust tema är bas och mörkt skrivs över i media-frågan.
+ * Kontrasterna är uträknade mot elementets faktiska bakgrund, se README.
+ */
 
 :root {
-  /* Ljust tema: Windows 98-skrivbord */
+  color-scheme: light;
+
+  /*
+   * Ljust tema: Windows 98-skrivbordstil.
+   */
   --color-bg: #d4d0c8;
   --color-surface: #e8e6e0;
   --color-text: #1a1a1a;
@@ -11,11 +17,15 @@
   --color-accent-hover: #000000;
   --color-border: #808080;
 
-  /* Verdana är standardfont. VT323 används bara till terminaldetaljer */
+  /*
+   * Verdana är standardfont. VT323 används till terminaldetaljer.
+   */
   --font-ui: Verdana, Geneva, "DejaVu Sans", sans-serif;
   --font-terminal: "VT323", "Courier New", monospace;
 
-  /* Avståndsskala. Allt i rem så layouten följer användarens textstorlek */
+  /*
+   * Avståndsskala. Allt i rem så layouten följer användarens textstorlek.
+   */
   --space-2xs: 0.25rem;
   --space-xs: 0.5rem;
   --space-s: 0.75rem;
@@ -24,19 +34,38 @@
   --space-xl: 2.5rem;
   --space-2xl: 4rem;
 
-  /* Radlängd i ch, så måttet per rad håller även om typsnittet byts */
+  /*
+   * Radlängd i ch så textens mått per rad håller även om typsnittet byts.
+   */
   --measure: 65ch;
 }
 
+/*
+ * Mörka värdena i en mixin.
+ */
+@mixin morka-varden {
+  color-scheme: dark;
+  --color-bg: #000000;
+  --color-surface: #111111;
+  --color-text: #ffffff;
+  --color-text-muted: #b3b3b3;
+  --color-accent: #0efd7a;
+  --color-accent-hover: #ffffff;
+  --color-border: #5a5a5a;
+}
+
+/*
+ * Om operativsystemets inställnignar inte är ljust så skrivs mörkt tema ut.
+ */
 @media (prefers-color-scheme: dark) {
-  :root {
-    /* Mörkt tema: LAN-party feeling på natten */
-    --color-bg: #000000;
-    --color-surface: #111111;
-    --color-text: #ffffff;
-    --color-text-muted: #b3b3b3;
-    --color-accent: #0efd7a;
-    --color-accent-hover: #ffffff;
-    --color-border: #5a5a5a;
+  :root:not([data-theme="light"]) {
+    @include morka-varden;
   }
+}
+
+/*
+ * Denna delen hanterar knappens val.
+ */
+:root[data-theme="dark"] {
+  @include morka-varden;
 }

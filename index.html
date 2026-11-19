@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Ctrl Alt Retro 2027 – Konferens</title>
+    <title>Ctrl Alt Retro 2027 - Konferens</title>
     <meta
       name="description"
-      content="Ctrl Alt Retro samlar dator-entusiaster och LAN-veteraner i Göteborg 12–14 mars. Program, talare, biljetter och vägbeskrivning."
+      content="Ctrl Alt Retro samlar dator-entusiaster och LAN-veteraner i Göteborg 12-14 mars. Program, talare, biljetter och vägbeskrivning."
     />
     <link
       rel="canonical"
@@ -18,10 +18,10 @@
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="sv_SE" />
-    <meta property="og:title" content="Ctrl Alt Retro 2027 – Konferens" />
+    <meta property="og:title" content="Ctrl Alt Retro 2027 - Konferens" />
     <meta
       property="og:description"
-      content="Tre dagar om datorer, CRT-skärmar och spelen som spelades på dem. 12–14 mars 2027 på Svenska Mässan i Göteborg."
+      content="Tre dagar om datorer, CRT-skärmar och spelen som spelades på dem. 12-14 mars 2027 på Svenska Mässan i Göteborg."
     />
     <meta
       property="og:url"
@@ -35,26 +35,35 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Ctrl Alt Retro 2027 i neongrön text på svart bakgrund" />
 
-    <!-- Krävs för att allt ska följa aktivt tema -->
+    <!-- Krävs för att allt ska följa aktivt tema. -->
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#d4d0c8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
 
-    <!-- Hämtar fontfilerna som cors-request för crossorigin -->
+    <!-- Hämtar fontfilerna som cors-request för crossorigin. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet" />
 
-    <!-- Kompileras från scss / av sass. Gitignorerad och byggs av GitHub Actions -->
+    <!-- Kompileras från scss / av sass. Gitignorerad och byggs av GitHub Actions. -->
     <link rel="stylesheet" href="css/main.css" />
+    <script>
+      /* JS kopplat till knappen för växling av mörkt och ljust tema (theme-toggler.js). */
+      /* Variabel för sparat tema, hämtas från currentTheme som aktiveras med knappvalet. */
+      const savedTheme = localStorage.getItem("currentTheme");
+      /* Körs om savedTheme innehåller ett värde, annars hoppar den över detta. */
+      if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+    </script>
+
+    <script src="js/theme-toggler.js" defer></script>
   </head>
 
   <body>
-    <!-- Första val i tab-ordning för att tangentbordsanvändare ska kunna hoppa till innehållet direkt -->
+    <!-- Första val i tab-ordning för att tangentbordsanvändare ska kunna hoppa till innehållet direkt. -->
     <a class="skip-link" href="#huvudinnehall">Hoppa till innehållet</a>
 
     <header class="site-header">
-      <!-- Använder p här istället för att detta inte är den direkta sidrubriken, kommer senare some h1 -->
+      <!-- Använder p här istället för att detta inte är den direkta sidrubriken, kommer senare some h1. -->
       <p class="site-header__wordmark">Ctrl Alt Retro</p>
 
       <nav class="site-nav" aria-label="Huvudmeny">
@@ -65,14 +74,15 @@
           <li><a class="site-nav__link" href="#plats">Plats</a></li>
         </ul>
       </nav>
+      <button class="theme-toggle" type="button" hidden>Byt tema</button>
     </header>
 
     <main id="huvudinnehall">
       <!-- aria-labelledby ger varje section ett namn, vilket är det som gör den
            till ett region-landmärke. Utan namn blir den generic och syns inte i
-           skärmläsarens landmärkeslista -->
+           skärmläsarens landmärkeslista. -->
       <section class="hero" aria-labelledby="hero-rubrik">
-        <p class="hero__kicker">12–14 mars 2027 · Svenska Mässan, Göteborg</p>
+        <p class="hero__kicker">12-14 mars 2027 · Svenska Mässan, Göteborg</p>
 
         <h1 id="hero-rubrik">Ctrl Alt Retro 2027</h1>
 
@@ -82,7 +92,7 @@
         </p>
 
         <!-- Ett a och inte en button: den flyttar dig inom sidan,
-             den utför ingenting -->
+             den utför ingenting. -->
         <a class="button" href="#biljetter">Köp biljett</a>
       </section>
       <section class="section" id="program" aria-labelledby="program-rubrik">
@@ -93,7 +103,7 @@
           beslut har fattats.
         </p>
 
-        <!-- ol och inte ul: tiderna gör ordningen till information -->
+        <!-- ol och inte ul: tiderna gör ordningen till information. -->
         <ol class="schedule">
           <li class="schedule__item">
             <time class="schedule__time" datetime="2027-03-12T09:30">09:30</time>
@@ -127,7 +137,7 @@
             <p>
               En hårddisk som är på väg att sluta fungera meddelar det sällan i förväg.
               Föreläsningen går igenom hur man tar en avbildning medan den fortfarande svarar, hur
-              man tolkar ljuden den gör, och hur man formulerar sig inför kollegor när innehållet
+              man tolkar ljuden den gör och hur man formulerar sig inför kollegor när innehållet
               inte gick att rädda. Visst utrymme för tyst minut är inlagt i schemat.
             </p>
           </li>
@@ -163,7 +173,7 @@
       <section class="section" id="talare" aria-labelledby="talare-rubrik">
         <h2 id="talare-rubrik">Talare</h2>
 
-        <!-- ul och inte ol: ordningen mellan talarna bär ingen information -->
+        <!-- ul och inte ol: ordningen mellan talarna bär ingen information. -->
         <ul class="speakers">
           <li>
             <article class="speaker">
@@ -372,7 +382,7 @@
         <dl class="venue__facts">
           <dt>Datum</dt>
           <dd>
-            <time datetime="2027-03-12">12 mars</time>–<time datetime="2027-03-14">
+            <time datetime="2027-03-12">12 mars</time>-<time datetime="2027-03-14">
               14 mars 2027
             </time>
           </dd>
@@ -388,14 +398,14 @@
 
         <p>
           Tidtabeller finns hos
-          <!-- extern länk: target öppnar i ny flik. rel's parametrar hindrar västtrafiksidan från att se vart användaren kom ifrån -->
+          <!-- extern länk: target öppnar i ny flik. rel's parametrar hindrar västtrafiksidan från att se vart användaren kom ifrån. -->
           <a href="https://www.vasttrafik.se/" target="_blank" rel="noopener noreferrer">
             Västtrafik</a
           >. Avvikelser i trafiken kommuniceras inte av oss.
         </p>
 
         <!-- figure och figcaption: bilden hör ihop med en bildtext och
-             figcaption knyter dem samman nedan -->
+             figcaption knyter dem samman nedan. -->
         <figure class="venue__map">
           <img
             src="img/karta.webp"
@@ -410,7 +420,7 @@
     </main>
 
     <footer class="site-footer">
-      <p>Ctrl Alt Retro 2027 – en fiktiv konferens byggd som skoluppgift.</p>
+      <p>Ctrl Alt Retro 2027 - en fiktiv konferens byggd som skoluppgift.</p>
     </footer>
   </body>
 </html>
