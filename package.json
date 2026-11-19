@@ -1,7 +1,7 @@
 {
   "name": "bcu26d-inl-2-konferens-tobias-ander",
   "version": "1.0.0",
-  "description": "SCANLINE - conference one-pager about retro computing and the demoscene",
+  "description": "Ctrl Alt Retro - conference one-pager about 1990-2010 computing",
   "private": true,
   "scripts": {
     "dev": "sass --watch scss/main.scss css/main.css --style=expanded",
