@@ -1,0 +1,29 @@
+.schedule {
+  display: flex;
+  flex-direction: column;
+  list-style-type: "";
+}
+
+.schedule__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  padding-block: var(--space-m);
+}
+
+/* Linje mellan punkterna förutom den sista. :not(:last-child) gör
+   det utan att jag ska behöva en extra klass. */
+.schedule__item:not(:last-child) {
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Klockslaget i VT323-fonten och accentfärg. */
+.schedule__time {
+  color: var(--color-accent);
+  font-family: var(--font-terminal);
+  font-size: 1.5rem;
+}
+
+.schedule__speaker {
+  color: var(--color-text-muted);
+}
