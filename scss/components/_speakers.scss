@@ -1,0 +1,92 @@
+/* Antalet kolumner räknas ut av grid. auto-fit fyller raden med så
+   många spalter som ryms och minmax säger att en spalt aldrig får bli
+   smalare än 14rem. */
+.speakers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--space-l);
+  list-style-type: "";
+}
+
+/* Barnselektor: bara för li direkt inuti .speakers. li görs till grid så att
+   kortet inuti sträcks ut för hela rutans höjd. */
+.speakers > li {
+  display: grid;
+}
+
+/* Kortet för enskild speaker. Färg och ram skiljer det från sidans bakgrund. */
+.speaker {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  border: 1px solid var(--color-border);
+  padding: var(--space-m);
+  position: relative;
+  background-color: var(--color-surface);
+}
+
+/* Bilderna är i 800×400 men kortet ska visa en kvadrat. aspect-ratio ger rutan
+   formen, object-fit: cover fyller den, och object-position väljer vilken
+   halva som syns. image-rendering: pixelated stänger av utjämningen. */
+.speaker__portrait {
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: left center;
+  image-rendering: pixelated;
+  /* Grön fosforton i fyra steg: grayscale tar bort färgen, sepia lägger på en
+     brun ton, hue-rotate vrider den till grönt, saturate styr styrkan. */
+  filter: grayscale(100%) sepia(55%) hue-rotate(75deg) saturate(150%);
+}
+
+/* :focus-within körs på kortet när det har fokus. fungerar både med Tab och med mus. */
+.speaker:hover .speaker__portrait,
+.speaker:focus-within .speaker__portrait {
+  filter: none;
+}
+
+/* Scanline-lagret för foton. Ett pseudo-element ochläggs exakt över porträttet
+ * : inset-inline ger det samma bredd som bilderna och aspect-ratio gör höjden lika stor. */
+.speaker::before {
+  content: "";
+  position: absolute;
+  inset-block-start: var(--space-m);
+  inset-inline: var(--space-m);
+  aspect-ratio: 1;
+  /* Bruset är en liten SVG som ritas direkt i CSS:en. feTurbulence genererar
+     slumpmönstret, feColorMatrix drar bort färgen ur det. Första lagret
+     ligger överst. */
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='brus'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23brus)' opacity='0.3'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(
+      to bottom,
+      rgb(0 0 0 / 55%) 0,
+      rgb(0 0 0 / 55%) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  pointer-events: none;
+}
+
+/* Skärmen slås på: linjerna slocknar och färgen kommer tillbaka.
+   :focus-within gör så att samma sak händer när länken i kortet aktiveras med Tab. */
+.speaker:hover::before,
+.speaker:focus-within::before {
+  opacity: 0;
+}
+
+/* Munnen rör sig bara för den som inte bett om mindre rörelse i sitt
+   operativsystem. */
+@media (prefers-reduced-motion: no-preference) {
+  /* Övergången mjukar upp påslaget i stället för att slå om tvärt. */
+  .speaker::before,
+  .speaker__portrait {
+    transition:
+      opacity 250ms ease,
+      filter 250ms ease;
+  }
+
+  .speaker:hover .speaker__portrait,
+  .speaker:focus-within .speaker__portrait {
+    animation: talar 0.4s steps(2, jump-none) infinite;
+  }
+}

@@ -1,0 +1,10 @@
+/* Två bildrutor i samma fil. Animationen flyttar utsnittet från vänstra
+   halvan till den högra och tillbaka. */
+@keyframes talar {
+  from {
+    object-position: left center;
+  }
+  to {
+    object-position: right center;
+  }
+}
