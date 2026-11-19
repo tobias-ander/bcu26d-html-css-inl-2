@@ -260,10 +260,128 @@
 
       <section class="section" id="biljetter" aria-labelledby="biljetter-rubrik">
         <h2 id="biljetter-rubrik">Biljetter</h2>
+
+        <p>
+          Samtliga nivåer ger tillträde till föreläsningarna. Skillnaden ligger i antalet dagar och
+          i hur mycket ansvar som följer med.
+        </p>
+
+        <ul class="tickets">
+          <li>
+            <article class="ticket">
+              <h3 class="ticket__name">Åskådare</h3>
+              <p class="ticket__price">425 kr</p>
+              <p>
+                För dig som vill se utställningen men ännu inte fattat beslut om resten av helgen.
+              </p>
+
+              <dl class="ticket__details">
+                <dt>Tillträde</dt>
+                <dd>Fredag</dd>
+                <dt>Sittplats</dt>
+                <dd>I mån av plats</dd>
+                <dt>Förtäring</dt>
+                <dd>Kaffe till och med 14.00</dd>
+              </dl>
+            </article>
+          </li>
+
+          <li>
+            <article class="ticket">
+              <h3 class="ticket__name">Deltagare</h3>
+              <p class="ticket__price">950 kr</p>
+              <p>För dig som bokat resan och redan meddelat hemma att du är borta hela helgen.</p>
+
+              <dl class="ticket__details">
+                <dt>Tillträde</dt>
+                <dd>Alla tre dagar</dd>
+                <dt>Sittplats</dt>
+                <dd>Reserverad</dd>
+                <dt>LAN</dt>
+                <dd>Egen plats med ström och nätverk</dd>
+                <dt>Förtäring</dt>
+                <dd>Lunch samtliga dagar</dd>
+              </dl>
+            </article>
+          </li>
+
+          <li>
+            <article class="ticket">
+              <h3 class="ticket__name">Nyckelperson</h3>
+              <p class="ticket__price">1 795 kr</p>
+              <p>
+                För dig som blev tillfrågad och inte hann svara. Nivån innebär förtroende och vissa
+                arbetsuppgifter.
+              </p>
+
+              <dl class="ticket__details">
+                <dt>Tillträde</dt>
+                <dd>Alla tre dagar samt uppbyggnad torsdag</dd>
+                <dt>Sittplats</dt>
+                <dd>Reserverad, nära nödutgång</dd>
+                <dt>LAN</dt>
+                <dd>Egen plats, uttag för tre enheter</dd>
+                <dt>Åtagande</dt>
+                <dd>Två pass i jourschemat för teknisk support</dd>
+                <dt>Förtäring</dt>
+                <dd>Lunch och middag</dd>
+              </dl>
+            </article>
+          </li>
+        </ul>
       </section>
 
       <section class="section" id="plats" aria-labelledby="plats-rubrik">
         <h2 id="plats-rubrik">Plats och praktisk information</h2>
+
+        <p>
+          Konferensen hålls i Svenska Mässans lokaler vid Korsvägen. Lokalen är vald för att den
+          rymmer samtliga deltagare samtidigt, vilket inte var fallet föregående år.
+        </p>
+
+        <address class="venue__address">
+          <p>Svenska Mässan</p>
+          <p>Mässans Gata 24</p>
+          <p>412 94 Göteborg</p>
+        </address>
+
+        <dl class="venue__facts">
+          <dt>Datum</dt>
+          <dd>
+            <time datetime="2027-03-12">12 mars</time>–<time datetime="2027-03-14">
+              14 mars 2027
+            </time>
+          </dd>
+          <dt>Hållplats</dt>
+          <dd>Korsvägen</dd>
+          <dt>Från Centralstationen</dt>
+          <dd>Spårvagn 2 eller 4</dd>
+          <dt>Från Brunnsparken</dt>
+          <dd>Spårvagn 5</dd>
+          <dt>Från Landvetter</dt>
+          <dd>Flygbussarna, cirka 20 minuter</dd>
+        </dl>
+
+        <p>
+          Tidtabeller finns hos
+          <!-- extern länk: target öppnar i ny flik. rel's parametrar hindrar västtrafiksidan från att se vart användaren kom ifrån -->
+          <a href="https://www.vasttrafik.se/" target="_blank" rel="noopener noreferrer">
+            Västtrafik</a
+          >. Avvikelser i trafiken kommuniceras inte av oss.
+        </p>
+
+        <!-- figure och figcaption: bilden hör ihop med en bildtext och
+             figcaption knyter dem samman nedan -->
+        <figure class="venue__map">
+          <img
+            src="img/karta.webp"
+            alt="Karta i pixelgrafik över området vid Korsvägen. Svenska Mässan ligger norr om Örgrytevägen, Gothia Towers strax söder om den, Liseberg i sydost och Mölndalsån i öster."
+            width="800"
+            height="450"
+            loading="lazy"
+          />
+          <figcaption>Svenska Mässan ligger på Korsvägens södra sida.</figcaption>
+        </figure>
       </section>
     </main>
 

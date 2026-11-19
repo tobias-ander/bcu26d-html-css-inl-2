@@ -1,0 +1,42 @@
+/* Samma rutnät som talargalleriet men 18rem som minsta spaltbredd i stället
+   för 14rem. Korten behöver lite större yta än talarkorten. */
+.tickets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: var(--space-l);
+  list-style-type: "";
+}
+
+.tickets > li {
+  display: grid;
+}
+
+.ticket {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  border: 1px solid var(--color-border);
+  padding: var(--space-m);
+  background-color: var(--color-surface);
+}
+
+/* Priset i terminalfonten, samma grepp som klockslagen i schemat. */
+.ticket__price {
+  color: var(--color-accent);
+  font-family: var(--font-terminal);
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.ticket__details {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-2xs) var(--space-s);
+  margin-block-start: auto;
+  border-top: 1px solid var(--color-border);
+  padding-block-start: var(--space-s);
+}
+
+.ticket__details dt {
+  color: var(--color-text-muted);
+}
