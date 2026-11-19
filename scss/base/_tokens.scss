@@ -1,8 +1,8 @@
-// Designtokens för hela sidan. Ljust tema är bas, mörkt skrivs över i media-frågan.
-// Kontrasterna är uträknade mot elementets faktiska bakgrund, se README.
+/* Designtokens för hela sidan. Ljust tema är bas, mörkt skrivs över i media-frågan.
+ * Kontrasterna är uträknade mot elementets faktiska bakgrund, se README. */
 
 :root {
-  // Ljust tema: Windows 98-skrivbord
+  /* Ljust tema: Windows 98-skrivbord */
   --color-bg: #d4d0c8;
   --color-surface: #e8e6e0;
   --color-text: #1a1a1a;
@@ -11,11 +11,11 @@
   --color-accent-hover: #000000;
   --color-border: #808080;
 
-  // Verdana är epokens standardfont. VT323 används bara till terminaldetaljer
+  /* Verdana är standardfont. VT323 används bara till terminaldetaljer */
   --font-ui: Verdana, Geneva, "DejaVu Sans", sans-serif;
   --font-terminal: "VT323", "Courier New", monospace;
 
-  // Avståndsskala. Allt i rem så layouten följer användarens textstorlek
+  /* Avståndsskala. Allt i rem så layouten följer användarens textstorlek */
   --space-2xs: 0.25rem;
   --space-xs: 0.5rem;
   --space-s: 0.75rem;
@@ -24,13 +24,13 @@
   --space-xl: 2.5rem;
   --space-2xl: 4rem;
 
-  // Radlängd i ch, så måttet håller även om typsnittet byts
+  /* Radlängd i ch, så måttet per rad håller även om typsnittet byts */
   --measure: 65ch;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    // Mörkt tema: LAN-party feeling på natten
+    /* Mörkt tema: LAN-party feeling på natten */
     --color-bg: #000000;
     --color-surface: #111111;
     --color-text: #ffffff;
