@@ -1,6 +1,6 @@
 @use "../abstracts/breakpoints" as bp;
 
-/* Wordmark och meny följer med av flex direction column. sidnamn till vänster och menyn till höger. */
+/* Staplat i kolumn på mobil. Från 36em en rad: namn vänster, meny höger. */
 .site-header {
   display: flex;
   flex-direction: column;

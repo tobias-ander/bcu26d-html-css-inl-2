@@ -2,7 +2,7 @@
    för 14rem. Korten behöver lite större yta än talarkorten. */
 .tickets {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
   gap: var(--space-l);
   list-style-type: "";
 }

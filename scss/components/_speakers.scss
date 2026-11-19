@@ -38,14 +38,15 @@
   filter: grayscale(100%) sepia(55%) hue-rotate(75deg) saturate(150%);
 }
 
-/* :focus-within körs på kortet när det har fokus. fungerar både med Tab och med mus. */
+/* hover för musen, focus-within för tangentbordet. Den senare matchar när
+   länken inuti kortet får fokus. */
 .speaker:hover .speaker__portrait,
 .speaker:focus-within .speaker__portrait {
   filter: none;
 }
 
-/* Scanline-lagret för foton. Ett pseudo-element ochläggs exakt över porträttet
- * : inset-inline ger det samma bredd som bilderna och aspect-ratio gör höjden lika stor. */
+/* Scanline-lagret. Ett pseudo-element som läggs över porträttet:
+ * inset-inline ger samma bredd som bilderna och aspect-ratio gör höjden lika stor öfr alla. */
 .speaker::before {
   content: "";
   position: absolute;
@@ -67,8 +68,7 @@
   pointer-events: none;
 }
 
-/* Skärmen slås på: linjerna slocknar och färgen kommer tillbaka.
-   :focus-within gör så att samma sak händer när länken i kortet aktiveras med Tab. */
+/* Brus och linjer slocknar. */
 .speaker:hover::before,
 .speaker:focus-within::before {
   opacity: 0;
@@ -89,4 +89,9 @@
   .speaker:focus-within .speaker__portrait {
     animation: talar 0.4s steps(2, jump-none) infinite;
   }
+}
+
+/* Auto-marginalen trycker länken till kortets nederkant så alla fem linjerar med varandra. */
+.speaker__talk {
+  margin-block-start: auto;
 }
