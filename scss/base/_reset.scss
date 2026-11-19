@@ -1,0 +1,56 @@
+/* Grundinställningar. Ingen färdig reset-fil används, de nollställer mer än
+   den här sidan har nytta av. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  line-height: 1.6;
+}
+
+/* Marginaler nollställs här och avstånd skapas med gap i layoutfilerna.
+   Marginaler som avstånd kollapsar in i varandra och blir oförutsägbara. */
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Egendesignad fokusmarkering. VG kräver att den är tydlig och inte bara
+   webbläsarens standard. :focus-visible träffar tangentbord men inte musklick. */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Mjuk scroll till menyns ankarlänkar, men bara för den som inte bett om
+   mindre rörelse i sitt operativsystem. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
