@@ -1,0 +1,18 @@
+/*
+ * Länken flyttas och göms ovanför skärmkanten. display: none och
+ * visibility: hidden hade plockat bort den ur tab-ordningen.
+ */
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: -4rem;
+  inset-inline-start: var(--space-xs);
+  padding: var(--space-xs) var(--space-m);
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  inset-block-start: var(--space-xs);
+}
