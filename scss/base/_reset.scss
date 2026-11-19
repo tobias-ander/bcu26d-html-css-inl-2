@@ -1,5 +1,7 @@
-/* Grundinställningar. Ingen färdig reset-fil används, de nollställer mer än
-   den här sidan har nytta av. */
+/*
+ * Grundinställningar. Ingen färdig reset-fil används, de nollställer mer än
+ * den här sidan har nytta av.
+ */
 
 *,
 *::before,
@@ -15,8 +17,10 @@ body {
   line-height: 1.6;
 }
 
-/* Marginaler nollställs här och avstånd skapas med gap i layoutfilerna.
-   Marginaler som avstånd kollapsar in i varandra och blir oförutsägbara. */
+/*
+ * Marginaler nollställs här och avstånd skapas med gap i layoutfilerna.
+ * Marginaler som avstånd kollapsar in i varandra och blir oförutsägbara.
+ */
 h1,
 h2,
 h3,
@@ -40,8 +44,10 @@ img {
   height: auto;
 }
 
-/* Webbläsarens standardlänkar är blåa #0000EE och lila när den är besökt. Mot
-   kortbakgrunden #111111 ger de sämre färg, rättar till detta här för att passa WCAG AA. */
+/*
+ * Webbläsarens standardlänkar är blåa #0000EE och lila när den är besökt. Mot
+ * kortbakgrunden #111111 ger de sämre färg, rättar till detta här för att passa WCAG AA.
+ */
 a {
   color: var(--color-accent);
 }
@@ -50,15 +56,19 @@ a:hover {
   color: var(--color-accent-hover);
 }
 
-/* Egendesignad fokusmarkering. VG kräver att den är tydlig och inte bara
-   webbläsarens standard. :focus-visible träffar tangentbord men inte musklick. */
+/*
+ * Egendesignad fokusmarkering. VG kräver att den är tydlig och inte bara
+ * webbläsarens standard. :focus-visible träffar tangentbord men inte musklick.
+ */
 :focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
 
-/* Mjuk scroll till menyns ankarlänkar, men bara för den som inte bett om
-   mindre rörelse i sitt operativsystem. */
+/*
+ * Mjuk scroll till menyns ankarlänkar, men bara för den som inte bett om
+ * mindre rörelse i sitt operativsystem.
+ */
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;

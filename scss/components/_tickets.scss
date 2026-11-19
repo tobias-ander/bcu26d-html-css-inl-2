@@ -1,5 +1,7 @@
-/* Samma rutnät som talargalleriet men 18rem som minsta spaltbredd i stället
-   för 14rem. Korten behöver lite större yta än talarkorten. */
+/*
+ * Samma rutnät som talargalleriet men 18rem som minsta spaltbredd i stället
+ * för 14rem. Korten behöver lite större yta än talarkorten.
+ */
 .tickets {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
@@ -20,7 +22,9 @@
   background-color: var(--color-surface);
 }
 
-/* Priset i terminalfonten, samma grepp som klockslagen i schemat. */
+/*
+ * Priset i terminalfonten, samma grepp som klockslagen i schemat.
+ */
 .ticket__price {
   color: var(--color-accent);
   font-family: var(--font-terminal);

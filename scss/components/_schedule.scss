@@ -11,13 +11,17 @@
   padding-block: var(--space-m);
 }
 
-/* Linje mellan punkterna förutom den sista. :not(:last-child) gör
-   det utan att jag ska behöva en extra klass. */
+/*
+ * Linje mellan punkterna förutom den sista. :not(:last-child) gör
+ * det utan att jag ska behöva en extra klass.
+ */
 .schedule__item:not(:last-child) {
   border-bottom: 1px solid var(--color-border);
 }
 
-/* Klockslaget i VT323-fonten och accentfärg. */
+/*
+ * Klockslaget i VT323-fonten och accentfärg.
+ */
 .schedule__time {
   color: var(--color-accent);
   font-family: var(--font-terminal);

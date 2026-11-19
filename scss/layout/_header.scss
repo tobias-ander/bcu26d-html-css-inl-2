@@ -1,6 +1,8 @@
 @use "../abstracts/breakpoints" as bp;
 
-/* Staplat i kolumn på mobil. Från 36em en rad: namn vänster, meny höger. */
+/*
+ * Staplat i kolumn på mobil. Från 36em en rad: namn vänster, meny höger.
+ */
 .site-header {
   display: flex;
   flex-direction: column;
@@ -14,14 +16,18 @@
   }
 }
 
-/* Versal Verdana med luft mellan bokstäver. */
+/*
+ * Versal Verdana med luft mellan bokstäver.
+ */
 .site-header__wordmark {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
-/* list-style-type: "" döljer punkterna men behåller listsemantiken. Funkar bättre för Safari webbläsare. */
+/*
+ * list-style-type: "" döljer punkterna men behåller listsemantiken. Funkar bättre för Safari webbläsare.
+ */
 .site-nav__list {
   display: flex;
   flex-wrap: wrap;

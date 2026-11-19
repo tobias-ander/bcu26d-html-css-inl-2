@@ -1,5 +1,7 @@
-/* Rubriker skalar flytande med clamp. Versalerna sätts i CSS med uppercase och inte i
-   HTML-texten */
+/*
+ * Rubriker skalar flytande med clamp. Versalerna sätts i CSS med uppercase och inte i
+ * HTML-texten.
+ */
 h1,
 h2,
 h3 {
@@ -21,7 +23,9 @@ h3 {
   font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
 }
 
-/* Radlängd i ch håller måttet per rad även om typsnittet byts */
+/*
+ * Radlängd i ch håller måttet per rad även om typsnittet byts.
+ */
 p {
   max-width: var(--measure);
 }

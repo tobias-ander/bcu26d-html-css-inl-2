@@ -1,4 +1,6 @@
-/* Egen fil för att knappen används övergripande både i hero och i biljettsektionen. */
+/*
+ * Egen fil för att knappen används övergripande både i hero och i biljettsektionen.
+ */
 .button {
   display: inline-flex;
   align-items: center;
@@ -13,7 +15,9 @@
   text-transform: uppercase;
 }
 
-/* Hover inverterar färgerna: ramen fylls och texten blir sidans bakgrundsfärg istället. */
+/*
+ * Hover inverterar färgerna: ramen fylls och texten blir sidans bakgrundsfärg istället.
+ */
 .button:hover {
   background-color: var(--color-accent);
   color: var(--color-bg);

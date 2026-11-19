@@ -1,4 +1,6 @@
-/* Samma maxbredd och kantluft på header, main och footer så att allt hänger ihop. */
+/*
+ * Samma maxbredd och kantluft på header, main och footer så att allt hänger ihop.
+ */
 .site-header,
 main,
 .site-footer {
@@ -7,7 +9,9 @@ main,
   padding-inline: var(--space-m);
 }
 
-/* Avstånd mellan sektionerna med gap istället för fasta marginaler. */
+/*
+ * Avstånd mellan sektionerna med gap istället för fasta marginaler.
+ */
 main {
   display: flex;
   flex-direction: column;
@@ -15,14 +19,18 @@ main {
   padding-block: var(--space-xl);
 }
 
-/* Samma stil inuti varje sektion */
+/*
+ * Samma stil inuti varje sektion.
+ */
 .section {
   display: flex;
   flex-direction: column;
   gap: var(--space-m);
 }
 
-/* Lite mer luft mellan hoppen/innehållet dit menylänkarna tar användaren. */
+/*
+ * Lite mer luft mellan hoppen/innehållet dit menylänkarna tar användaren.
+ */
 [id] {
   scroll-margin-block-start: var(--space-l);
 }

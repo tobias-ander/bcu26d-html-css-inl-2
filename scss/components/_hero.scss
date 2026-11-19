@@ -5,7 +5,9 @@
   padding-block: var(--space-2xl);
 }
 
-/* Terminalfonten sparas till sånt som ska se ut som skärmtext, resten av sidan kör Verdana. */
+/*
+ * Terminalfonten sparas till sånt som ska se ut som skärmtext, resten av sidan kör Verdana.
+ */
 .hero__kicker {
   color: var(--color-accent);
   font-family: var(--font-terminal);
@@ -14,7 +16,9 @@
   text-transform: uppercase;
 }
 
-/* Lite större text än vanlig brödtext men inte en rubrik. */
+/*
+ * Lite större text än vanlig brödtext men inte en rubrik.
+ */
 .hero__intro {
   font-size: 1.125rem;
 }
