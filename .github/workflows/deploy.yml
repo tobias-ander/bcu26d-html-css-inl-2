@@ -32,13 +32,34 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+
+      # Sass ligger i devDependencies och måste installeras i CI,
+      # eftersom css/ är gitignorerad och alltså inte finns i repot.
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build CSS
+        run: npm run build
+
+      # Utan detta laddas ~13 MB beroenden upp till Pages.
+      - name: Remove dependencies before upload
+        run: rm -rf node_modules
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           # Upload entire repository
-          path: '.'
+          path: "."
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
