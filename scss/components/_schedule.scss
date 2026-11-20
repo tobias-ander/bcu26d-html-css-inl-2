@@ -1,3 +1,5 @@
+@use "../abstracts/mixins" as bp;
+
 .schedule {
   display: flex;
   flex-direction: column;
@@ -19,9 +21,6 @@
   border-bottom: 1px solid var(--color-border);
 }
 
-/*
- * Klockslaget i VT323-fonten och accentfärg.
- */
 .schedule__time {
   color: var(--color-accent);
   font-family: var(--font-terminal);
@@ -29,5 +28,26 @@
 }
 
 .schedule__speaker {
-  color: var(--color-text-muted);
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+@include bp.from-tablet {
+  /*
+   * Klockslaget får en egen spalt till vänster och sträcks över alla rader.
+   * Resten av punktens innehåll hamnar i nästa spalt.
+   */
+  .schedule__item {
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+    column-gap: var(--space-l);
+  }
+
+  .schedule__time {
+    grid-row: 1/-1;
+  }
+
+  .schedule__item > :not(.schedule__time) {
+    grid-column: 2;
+  }
 }

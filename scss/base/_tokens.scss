@@ -40,9 +40,6 @@
   --measure: 65ch;
 }
 
-/*
- * Mörka värdena i en mixin.
- */
 @mixin morka-varden {
   color-scheme: dark;
   --color-bg: #000000;
@@ -55,7 +52,7 @@
 }
 
 /*
- * Om operativsystemets inställnignar inte är ljust så skrivs mörkt tema ut.
+ * Om operativsystemets inställningar inte är ljust så skrivs mörkt tema ut.
  */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {

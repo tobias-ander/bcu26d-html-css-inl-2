@@ -59,7 +59,7 @@
 
 /*
  * Scanline-lagret. Ett pseudo-element som läggs över porträttet:
- * inset-inline ger samma bredd som bilderna och aspect-ratio gör höjden lika stor öfr alla.
+ * inset-inline ger samma bredd som bilderna och aspect-ratio gör höjden lika stor för alla.
  */
 .speaker::before {
   content: "";
@@ -118,4 +118,12 @@
  */
 .speaker__talk {
   margin-block-start: auto;
+}
+
+.speaker__name {
+  color: var(--color-accent);
+}
+
+.speaker__role {
+  font-weight: 700;
 }

@@ -1,0 +1,35 @@
+/*
+ * Brytpunkter i em, inte px. värdena i em räknas mot användarens webbläsares
+ * grundstorlek.
+ */
+
+$tablet: 36em;
+$desktop: 64em;
+
+@mixin from-tablet {
+  @media (min-width: $tablet) {
+    @content;
+  }
+}
+
+@mixin from-desktop {
+  @media (min-width: $desktop) {
+    @content;
+  }
+}
+
+/*
+ * Två dl-listor delar uppbyggnad: biljetternas fält och platssektionens
+ * faktalista. Avstånd och ramar skiljer sig åt och sätts i komponenterna.
+ */
+@mixin definition-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+}
+
+@mixin definition-label {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}

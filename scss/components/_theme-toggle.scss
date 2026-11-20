@@ -1,6 +1,3 @@
-/*
- * Knappens styling för att växla mellan mörkt och lust tema.
- */
 .theme-toggle {
   min-height: 2.75rem;
   padding-inline: var(--space-m);
@@ -14,9 +11,6 @@
   cursor: pointer;
 }
 
-/*
- * Och stylingen för hoverfunktionen.
- */
 .theme-toggle:hover {
   border-color: var(--color-accent);
   color: var(--color-accent-hover);

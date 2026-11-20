@@ -1,4 +1,4 @@
-@use "../abstracts/breakpoints" as bp;
+@use "../abstracts/mixins" as bp;
 
 /*
  * Staplat i kolumn på mobil. Från 36em en rad: namn vänster, meny höger.
@@ -16,9 +16,6 @@
   }
 }
 
-/*
- * Versal Verdana med luft mellan bokstäver.
- */
 .site-header__wordmark {
   font-weight: 700;
   letter-spacing: 0.1em;

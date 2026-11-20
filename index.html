@@ -66,7 +66,7 @@
       <!-- Använder p här istället för att detta inte är den direkta sidrubriken, kommer senare some h1. -->
       <p class="site-header__wordmark">Ctrl Alt Retro</p>
 
-      <nav class="site-nav" aria-label="Huvudmeny">
+      <nav aria-label="Huvudmeny">
         <ul class="site-nav__list">
           <li><a class="site-nav__link" href="#program">Program</a></li>
           <li><a class="site-nav__link" href="#talare">Talare</a></li>
@@ -108,7 +108,7 @@
         <ol class="schedule">
           <li class="schedule__item">
             <time class="schedule__time" datetime="2027-03-12T09:30">09:30</time>
-            <h3 class="schedule__title">Glide, Direct3D och december 2000</h3>
+            <h3>Glide, Direct3D och december 2000</h3>
             <p class="schedule__speaker">Petra Dahlgren</p>
             <p>
               Glide var 3dfx eget programmeringsgränssnitt och fungerade enbart på deras egna
@@ -121,7 +121,7 @@
 
           <li class="schedule__item">
             <time class="schedule__time" datetime="2027-03-12T11:00">11:00</time>
-            <h3 class="schedule__title">SET BLASTER=A220 I5 D1</h3>
+            <h3>SET BLASTER=A220 I5 D1</h3>
             <p class="schedule__speaker">Mehmet Yildiz</p>
             <p>
               Ett ljudkort i DOS behövde tre uppgifter för att fungera: portadress, avbrottsnummer
@@ -133,7 +133,7 @@
 
           <li class="schedule__item">
             <time class="schedule__time" datetime="2027-03-12T13:00">13:00</time>
-            <h3 class="schedule__title">Att läsa en IDE-disk som inte längre vill</h3>
+            <h3>Att läsa en IDE-disk som inte längre vill</h3>
             <p class="schedule__speaker">Annika Lindqvist</p>
             <p>
               En hårddisk som är på väg att sluta fungera meddelar det sällan i förväg.
@@ -145,7 +145,7 @@
 
           <li class="schedule__item">
             <time class="schedule__time" datetime="2027-03-12T14:30">14:30</time>
-            <h3 class="schedule__title">Bassängen utan stege</h3>
+            <h3>Bassängen utan stege</h3>
             <p class="schedule__speaker">Jonas Ek</p>
             <p>
               I The Sims från år 2000 gick det att ta bort stegen medan en sim fortfarande befann
@@ -158,7 +158,7 @@
 
           <li class="schedule__item">
             <time class="schedule__time" datetime="2027-03-12T16:00">16:00</time>
-            <h3 class="schedule__title">Förankring av planen före genomförande</h3>
+            <h3>Förankring av planen före genomförande</h3>
             <p class="schedule__speaker">Sara Nyman</p>
             <p>
               Den 11 maj 2005 lade gillet Pals for Life upp en inspelning från Upper Blackrock Spire
@@ -297,76 +297,76 @@
           Samtliga nivåer ger tillträde till föreläsningarna. Skillnaden ligger i antalet dagar och
           i hur mycket ansvar som följer med.
         </p>
-
         <ul class="tickets">
           <li>
             <article class="ticket">
-              <h3 class="ticket__name">Åskådare</h3>
+              <h3>Åskådare</h3>
               <p class="ticket__price">425 kr</p>
-              <p>
-                För dig som vill se utställningen men ännu inte fattat beslut om resten av helgen.
-              </p>
+              <p class="ticket__code">ART. CAR27-A</p>
 
               <dl class="ticket__details">
-                <dt>Tillträde</dt>
-                <dd>Fredag</dd>
-                <dt>Sittplats</dt>
+                <dt>Giltighet</dt>
+                <dd>Fredag 12 mars</dd>
+                <dt>Plats</dt>
                 <dd>I mån av plats</dd>
+                <dt>LAN-plats</dt>
+                <dd>Ingår ej</dd>
                 <dt>Förtäring</dt>
-                <dd>Kaffe till och med 14.00</dd>
+                <dd>Kaffe till 14.00</dd>
               </dl>
+
+              <p class="ticket__terms">Biljetten är personlig. Återköp sker ej.</p>
               <a class="button" href="#biljetter">Köp Åskådare</a>
             </article>
           </li>
 
           <li>
             <article class="ticket">
-              <h3 class="ticket__name">Deltagare</h3>
+              <h3>Deltagare</h3>
               <p class="ticket__price">950 kr</p>
-              <p>För dig som bokat resan och redan meddelat hemma att du är borta hela helgen.</p>
+              <p class="ticket__code">ART. CAR27-D</p>
 
               <dl class="ticket__details">
-                <dt>Tillträde</dt>
-                <dd>Alla tre dagar</dd>
-                <dt>Sittplats</dt>
+                <dt>Giltighet</dt>
+                <dd>12-14 mars</dd>
+                <dt>Plats</dt>
                 <dd>Reserverad</dd>
-                <dt>LAN</dt>
-                <dd>Egen plats med ström och nätverk</dd>
+                <dt>LAN-plats</dt>
+                <dd>Ingår</dd>
                 <dt>Förtäring</dt>
-                <dd>Lunch samtliga dagar</dd>
+                <dd>Lunch alla dagar</dd>
               </dl>
+
+              <p class="ticket__terms">Biljetten är personlig. Återköp sker ej.</p>
               <a class="button" href="#biljetter">Köp Deltagare</a>
             </article>
           </li>
 
           <li>
             <article class="ticket">
-              <h3 class="ticket__name">Nyckelperson</h3>
+              <h3>Nyckelperson</h3>
               <p class="ticket__price">1 795 kr</p>
-              <p>
-                För dig som blev tillfrågad och inte hann svara. Nivån innebär förtroende och vissa
-                arbetsuppgifter.
-              </p>
+              <p class="ticket__code">ART. CAR27-N</p>
 
               <dl class="ticket__details">
-                <dt>Tillträde</dt>
-                <dd>Alla tre dagar samt uppbyggnad torsdag</dd>
-                <dt>Sittplats</dt>
+                <dt>Giltighet</dt>
+                <dd>11-14 mars, inklusive uppbyggnad</dd>
+                <dt>Plats</dt>
                 <dd>Reserverad, nära nödutgång</dd>
-                <dt>LAN</dt>
-                <dd>Egen plats, uttag för tre enheter</dd>
-                <dt>Åtagande</dt>
-                <dd>Två pass i jourschemat för teknisk support</dd>
+                <dt>LAN-plats</dt>
+                <dd>Ingår, tre uttag</dd>
                 <dt>Förtäring</dt>
                 <dd>Lunch och middag</dd>
               </dl>
+
+              <p class="ticket__terms">Biljetten är personlig. Återköp sker ej.</p>
               <a class="button" href="#biljetter">Köp Nyckelperson</a>
             </article>
           </li>
         </ul>
       </section>
 
-      <section class="section" id="plats" aria-labelledby="plats-rubrik">
+      <section class="section venue" id="plats" aria-labelledby="plats-rubrik">
         <h2 id="plats-rubrik">Plats och praktisk information</h2>
 
         <p>

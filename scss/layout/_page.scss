@@ -19,13 +19,12 @@ main {
   padding-block: var(--space-xl);
 }
 
-/*
- * Samma stil inuti varje sektion.
- */
 .section {
   display: flex;
   flex-direction: column;
   gap: var(--space-m);
+  border-top: 1px solid var(--color-border);
+  padding-block-start: var(--space-xl);
 }
 
 /*
