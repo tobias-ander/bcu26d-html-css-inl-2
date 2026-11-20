@@ -1,6 +1,6 @@
 {
   "url": "https://medieinstitutet.github.io/bcu26d-inl-2-konferens-tobias-ander/",
-  "version": "26.11.19",
+  "version": "26.11.20",
   "messages": [
     {
       "type": "info",
@@ -219,8 +219,8 @@
     },
     {
       "type": "info",
-      "lastLine": 187,
-      "firstLine": 180,
+      "lastLine": 188,
+      "firstLine": 181,
       "lastColumn": 16,
       "firstColumn": 15,
       "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
@@ -230,8 +230,8 @@
     },
     {
       "type": "info",
-      "lastLine": 210,
-      "firstLine": 203,
+      "lastLine": 211,
+      "firstLine": 204,
       "lastColumn": 16,
       "firstColumn": 15,
       "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
@@ -241,8 +241,8 @@
     },
     {
       "type": "info",
-      "lastLine": 232,
-      "firstLine": 225,
+      "lastLine": 233,
+      "firstLine": 226,
       "lastColumn": 16,
       "firstColumn": 15,
       "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
@@ -252,8 +252,8 @@
     },
     {
       "type": "info",
-      "lastLine": 254,
-      "firstLine": 247,
+      "lastLine": 255,
+      "firstLine": 248,
       "lastColumn": 16,
       "firstColumn": 15,
       "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
@@ -263,8 +263,8 @@
     },
     {
       "type": "info",
-      "lastLine": 277,
-      "firstLine": 270,
+      "lastLine": 278,
+      "firstLine": 271,
       "lastColumn": 16,
       "firstColumn": 15,
       "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
@@ -274,8 +274,8 @@
     },
     {
       "type": "info",
-      "lastLine": 416,
-      "firstLine": 410,
+      "lastLine": 417,
+      "firstLine": 411,
       "lastColumn": 12,
       "firstColumn": 11,
       "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",

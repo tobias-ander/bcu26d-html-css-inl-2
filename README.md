@@ -61,11 +61,29 @@ Sidan har två olika teman (ljust och mörkt) via `prefers-color-scheme`.
 | Accent hover | `#000000` |
 | Ram          | `#808080` |
 
-## Lighthouse
+## Granskningar
 
-Mobilläge kört mot den publicerade sidan.
+Sidan är granskad med tre verktyg. Full transparens: Best Practices stannade på 96.
 
-![Lighthouse-resultat](audits/lighthouse-mobil.png)
+| Verktyg                     | Resultat                                                       |
+| --------------------------- | -------------------------------------------------------------- |
+| W3C HTML Validator          | No errors or warnings to show                                  |
+| Chrome Lighthouse, Mobile   | Performance 99, Accessibility 100, Best Practices 96, SEO 100  |
+| Chrome Lighthouse, Desktop  | Performance 100, Accessibility 100, Best Practices 96, SEO 100 |
+| Firefox Accessibility Tools | Inga problem                                                   |
+
+Skärmdumparna ligger i mappen `audits/`.
+
+| Skärmdump                                                                 | Innehåll                             |
+| ------------------------------------------------------------------------- | ------------------------------------ |
+| [w3c-html-validator.png](audits/w3c-html-validator.png)                   | Validatorns sammanfattning           |
+| [lighthouse-mobile-settings.png](audits/lighthouse-mobile-settings.png)   | Inställningar, Mobile                |
+| [lighthouse-mobile.png](audits/lighthouse-mobile.png)                     | Resultat, Mobile                     |
+| [lighthouse-desktop-settings.png](audits/lighthouse-desktop-settings.png) | Inställningar, Desktop               |
+| [lighthouse-desktop.png](audits/lighthouse-desktop.png)                   | Resultat, Desktop                    |
+| [firefox-accessibility.png](audits/firefox-accessibility.png)             | Resultatet från fliken Accessibility |
+
+![Lighthouse mobilläge](audits/lighthouse-mobile.png)
 
 ## AI-logg och process
 
