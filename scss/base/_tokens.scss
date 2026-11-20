@@ -1,6 +1,6 @@
 /*
- * Designtokens för hela sidan. Ljust tema är bas och mörkt skrivs över i media-frågan.
- * Kontrasterna är uträknade mot elementets faktiska bakgrund, se README.
+ * Designtokens för hela sidan. Ljust tema är bas och mörkt skrivs över beroende på valt användartema.
+ * Kontrasterna är uträknade mot elementets faktiska bakgrund med WCAG-formeln.
  */
 
 :root {
