@@ -83,8 +83,6 @@ Skärmdumparna ligger i mappen `audits/`.
 | [lighthouse-desktop.png](audits/lighthouse-desktop.png)                   | Resultat, Desktop                    |
 | [firefox-accessibility.png](audits/firefox-accessibility.png)             | Resultatet från fliken Accessibility |
 
-![Lighthouse mobilläge](audits/lighthouse-mobile.png)
-
 ## AI-logg och process
 
 ### Verktyg
